@@ -1,0 +1,35 @@
+{
+ "total_duration": 45.0,
+ "lead_in": 0.0,
+ "tail_out": 0.0,
+ "tempo": 1.0511,
+ "segments": [
+  {
+   "id": 1,
+   "scene": "",
+   "caption": "",
+   "vo": "Two thousand years",
+   "start": 0.0,
+   "end": 1.446,
+   "duration": 1.446
+  },
+  {
+   "id": 2,
+   "scene": "",
+   "caption": "",
+   "vo": "old, and still a mystery",
+   "start": 1.969,
+   "end": 5.147,
+   "duration": 3.178
+  },
+  {
+   "id": 3,
+   "scene": "",
+   "caption": "",
+   "vo": "In nineteen hundred",
+   "start": 6.232,
+   "end": 7.24,
+   "duration": 1.008
+  }
+ ]
+}
